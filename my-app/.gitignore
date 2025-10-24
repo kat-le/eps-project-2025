@@ -1,9 +1,5 @@
 # Maven
 target/
-!.mvn/wrapper/maven-wrapper.jar
-.mvn/
-mvnw
-mvnw.cmd
 
 # IDEs
 .idea/
